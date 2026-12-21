@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this interim software snapshot separately from the primary studies."
+title: "Electric vehicle charging and the energy transition — interim systematic review replication package"
+authors:
+  - family-names: Hamam
+    given-names: H.
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/hamamh66/ev-charging-evidence"

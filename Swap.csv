@@ -1,0 +1,13 @@
+﻿Record,Slots,Strategy,Baseline kg CO2e,Strategy kg CO2e,Reported saving (%),From means (%),Gap (points),At one decimal
+EV-206,5,Price,4897.93,4825.39,1.6,1.48103,-0.11897,Different
+EV-206,5,Predicted carbon,4897.93,4806.34,1.8,1.86997,0.06997,Different
+EV-206,5,Perfect information,4897.93,4781.68,2.5,2.37345,-0.12655,Different
+EV-206,10,Price,4935.43,4768.22,3.4,3.38795,-0.01205,Matches
+EV-206,10,Predicted carbon,4935.43,4727.35,4.2,4.21605,0.01605,Matches
+EV-206,10,Perfect information,4935.43,4688.42,5.2,5.00483,-0.19517,Different
+EV-206,15,Price,4894.19,4652.34,4.9,4.94157,0.04157,Matches
+EV-206,15,Predicted carbon,4894.19,4590.17,6.2,6.21186,0.01186,Matches
+EV-206,15,Perfect information,4894.19,4524.51,7.8,7.55345,-0.24655,Different
+EV-206,20,Price,4887.25,4606.6,5.5,5.74249,0.24249,Different
+EV-206,20,Predicted carbon,4887.25,4508.92,7.5,7.74116,0.24116,Different
+EV-206,20,Perfect information,4887.25,4390.98,10.6,10.15438,-0.44562,Different

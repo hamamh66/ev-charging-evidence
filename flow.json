@@ -1,0 +1,24 @@
+{
+  "screened": 883,
+  "referred": 747,
+  "availability": {
+    "Platform listed": 452,
+    "DOI matched": 121,
+    "Missing": 160,
+    "Check version": 14
+  },
+  "paired": [
+    [
+      130,
+      0
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "decisions": {
+    "Include": 131,
+    "Exclude": 4
+  }
+}

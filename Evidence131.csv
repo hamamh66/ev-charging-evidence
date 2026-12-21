@@ -1,0 +1,132 @@
+Record,DOI,Index year,File check,Topic,Evidence design,PDF pages,Use
+EV-003,https://doi.org/10.1109/hora58378.2023.10156797,2023,DOI matched,Renewables and storage,System model or optimization,7,Reported magnitude
+EV-009,https://doi.org/10.1016/j.scs.2023.104708,2023,DOI matched,Emissions,System model or optimization,13-14,Paired levels
+EV-029,https://doi.org/10.1109/spies63782.2024.10982869,2024,DOI matched,Network and scheduling,System model or optimization,5-6,Direction or profile
+EV-031,https://doi.org/10.1109/tia.2025.3532914,2025,DOI matched,Network and scheduling,System model or optimization,"5-6,8",Reported magnitude
+EV-036,https://doi.org/10.1109/eem54602.2022.9921051,2022,DOI matched,Network and scheduling,System model or optimization,4,Reported magnitude
+EV-037,https://doi.org/10.1016/j.apenergy.2024.122904,2024,DOI matched,Emissions,System model or optimization,11,Reported magnitude
+EV-040,https://doi.org/10.1109/iecon58223.2025.11221672,2025,DOI matched,Renewables and storage,Trial or prototype,6,Context or design
+EV-041,https://doi.org/10.1109/southeastcon52093.2024.10500174,2024,DOI matched,Emissions,System model or optimization,4,Context or design
+EV-057,https://doi.org/10.1109/acpee60788.2024.10532435,2024,DOI matched,Emissions,System model or optimization,5,Hold claim
+EV-058,https://doi.org/10.1109/iavvc61942.2025.11219506,2025,DOI matched,Emissions,System model or optimization,4-5,Direction or profile
+EV-077,https://doi.org/10.1109/peeiacon63629.2024.10799943,2024,DOI matched,Network and scheduling,Device or station model,5,Context or design
+EV-079,https://doi.org/10.1109/pedstc65486.2025.10911988,2025,DOI matched,Renewables and storage,System model or optimization,6,Direction or profile
+EV-085,https://doi.org/10.1109/itecasia-pacific63159.2024.10738604,2024,DOI matched,Emissions,System model or optimization,6,Reported magnitude
+EV-088,https://doi.org/10.1016/j.enconman.2022.115532,2022,DOI matched,Emissions,System model or optimization,8,Reported magnitude
+EV-090,https://doi.org/10.1109/iccep57914.2023.10247391,2023,DOI matched,Renewables and storage,System model or optimization,4,Direction or profile
+EV-094,https://doi.org/10.1109/icscna58489.2023.10370707,2023,DOI matched,Renewables and storage,Device or station model,4,Context or design
+EV-101,https://doi.org/10.1109/sti64222.2024.10951070,2024,DOI matched,Renewables and storage,Device or station model,4,Context or design
+EV-103,https://doi.org/10.1109/powertech59965.2025.11180223,2025,DOI matched,Network and scheduling,System model or optimization,7,Reported magnitude
+EV-111,https://doi.org/10.1016/j.segan.2022.100991,2023,DOI matched,Network and scheduling,System model or optimization,8,Reported magnitude
+EV-116,https://doi.org/10.1109/parc59193.2024.10486230,2024,DOI matched,Renewables and storage,Device or station model,5,Context or design
+EV-128,https://doi.org/10.1109/isie54533.2024.10595780,2024,DOI matched,Network and scheduling,System model or optimization,5-6,Context or design
+EV-134,https://doi.org/10.1109/acpee64358.2025.11041554,2025,DOI matched,Network and scheduling,System model or optimization,5,Reported magnitude
+EV-145,https://doi.org/10.1016/j.jpowsour.2023.233545,2023,DOI matched,Renewables and storage,Device or station model,7,Context or design
+EV-147,https://doi.org/10.1109/icopesa61191.2024.10743432,2024,DOI matched,Renewables and storage,Trial or prototype,4,Context or design
+EV-148,https://doi.org/10.1109/ssdee64538.2025.10968663,2025,DOI matched,Renewables and storage,Device or station model,5,Context or design
+EV-155,https://doi.org/10.1109/sceecs61402.2024.10481876,2024,DOI matched,Renewables and storage,Device or station model,4-5,Context or design
+EV-159,https://doi.org/10.1109/naps66256.2025.11272356,2025,DOI matched,Access and service,System model or optimization,5,Reported magnitude
+EV-169,https://doi.org/10.1109/sceecs64059.2025.10940653,2025,DOI matched,Renewables and storage,Methods or demonstration,"3,5-6",Hold claim
+EV-171,https://doi.org/10.1109/ispec59716.2024.10892435,2024,DOI matched,Renewables and storage,System model or optimization,5,Paired levels
+EV-173,https://doi.org/10.1109/3ict64318.2024.10824650,2024,DOI matched,Renewables and storage,Device or station model,6,Context or design
+EV-175,https://doi.org/10.1109/icsmartgrid61824.2024.10578147,2024,DOI matched,Renewables and storage,System model or optimization,3,Context or design
+EV-187,https://doi.org/10.1016/j.trd.2023.103918,2024,DOI matched,Network and scheduling,System model or optimization,21,Reported magnitude
+EV-189,https://doi.org/10.1109/vppc55846.2022.10003274,2022,DOI matched,Network and scheduling,System model or optimization,6,Direction or profile
+EV-191,https://doi.org/10.1109/esars-itec57127.2023.10114889,2023,DOI matched,Renewables and storage,System model or optimization,5,Reported magnitude
+EV-193,https://doi.org/10.1109/isgteurope56780.2023.10407761,2023,DOI matched,Network and scheduling,Inventory or profile,4,Direction or profile
+EV-194,https://doi.org/10.1109/icopesa56898.2023.10140519,2023,DOI matched,Network and scheduling,System model or optimization,4,Reported magnitude
+EV-198,https://doi.org/10.1016/j.trd.2024.104123,2024,DOI matched,Access and service,Spatial or survey,"6,11",Reported magnitude
+EV-203,https://doi.org/10.1109/sgse66281.2025.11200192,2025,DOI matched,Emissions,System model or optimization,4,Paired levels
+EV-204,https://doi.org/10.1109/upec65436.2025.11279746,2025,DOI matched,Renewables and storage,System model or optimization,5-6,Direction or profile
+EV-206,https://doi.org/10.1109/iecon58223.2025.11221029,2025,Check version,Emissions,System model or optimization,5-6,Hold claim
+EV-207,https://doi.org/10.1109/icgeps69938.2026.11522208,2026,DOI matched,Emissions,System model or optimization,4,Direction or profile
+EV-208,https://doi.org/10.1109/wf-iot64238.2025.11270770,2025,DOI matched,Emissions,System model or optimization,3,Reported magnitude
+EV-209,https://doi.org/10.1109/gtdasia60461.2025.11313269,2025,DOI matched,Emissions,Inventory or profile,4,Reported magnitude
+EV-210,https://doi.org/10.1109/icips67876.2025.11332153,2025,DOI matched,Emissions,System model or optimization,3-4,Direction or profile
+EV-213,https://doi.org/10.1109/iccep65222.2025.11143696,2025,DOI matched,Emissions,System model or optimization,7,Reported magnitude
+EV-215,https://doi.org/10.1109/wsc57314.2022.10015432,2022,Check version,Renewables and storage,System model or optimization,"3,11",Context or design
+EV-217,https://doi.org/10.1109/iconat53423.2022.9725855,2022,DOI matched,Renewables and storage,Device or station model,4-5,Context or design
+EV-230,https://doi.org/10.1016/j.energy.2023.128983,2023,DOI matched,Network and scheduling,System model or optimization,10,Direction or profile
+EV-231,https://doi.org/10.1109/pesgm52009.2025.11225742,2025,Check version,Access and service,System model or optimization,5,Context or design
+EV-233,https://doi.org/10.1016/j.eswa.2023.119801,2023,DOI matched,Access and service,System model or optimization,15,Context or design
+EV-254,https://doi.org/10.1109/tits.2022.3166781,2022,DOI matched,Network and scheduling,System model or optimization,9,Direction or profile
+EV-256,https://doi.org/10.1016/j.apenergy.2024.122931,2024,DOI matched,Network and scheduling,System model or optimization,12,Reported magnitude
+EV-273,https://doi.org/10.1109/swc57546.2023.10448563,2023,Check version,Renewables and storage,System model or optimization,5,Paired levels
+EV-295,https://doi.org/10.1016/j.apenergy.2022.120259,2022,DOI matched,Emissions,System model or optimization,7,Paired levels
+EV-335,https://doi.org/10.1016/j.segan.2022.100989,2023,DOI matched,Network and scheduling,System model or optimization,10,Direction or profile
+EV-402,https://doi.org/10.1109/tia.2024.3477426,2024,DOI matched,Access and service,System model or optimization,8-9,Reported magnitude
+EV-409,https://doi.org/10.1016/j.erss.2024.103622,2024,DOI matched,Access and service,Spatial or survey,"5,9",Direction or profile
+EV-417,https://doi.org/10.1016/j.trd.2023.103848,2023,DOI matched,Emissions,System model or optimization,13,Reported magnitude
+EV-424,https://doi.org/10.1016/j.segan.2022.100973,2022,DOI matched,Renewables and storage,System model or optimization,18,Context or design
+EV-460,https://doi.org/10.1016/j.energy.2023.128332,2023,DOI matched,Renewables and storage,System model or optimization,14,Context or design
+EV-473,https://doi.org/10.1016/j.energy.2023.128494,2023,DOI matched,Network and scheduling,System model or optimization,5,Reported magnitude
+EV-481,https://doi.org/10.1016/j.enconman.2023.117571,2023,DOI matched,Emissions,System model or optimization,12,Reported magnitude
+EV-497,https://doi.org/10.1016/j.segan.2022.100972,2022,DOI matched,Network and scheduling,System model or optimization,10,Paired levels
+EV-503,https://doi.org/10.1016/j.apenergy.2022.118704,2022,DOI matched,Access and service,System model or optimization,13,Context or design
+EV-512,https://doi.org/10.1016/j.compeleceng.2024.109317,2024,DOI matched,Network and scheduling,System model or optimization,17,Reported magnitude
+EV-521,https://doi.org/10.1016/j.est.2023.109052,2023,DOI matched,Network and scheduling,System model or optimization,9,Reported magnitude
+EV-531,https://doi.org/10.1016/j.est.2023.108565,2023,DOI matched,Access and service,System model or optimization,12,Reported magnitude
+EV-550,https://doi.org/10.1109/igessc55810.2022.9955326,2022,DOI matched,Network and scheduling,System model or optimization,6,Reported magnitude
+EV-554,https://doi.org/10.1109/eurocon56442.2023.10198994,2023,DOI matched,Network and scheduling,System model or optimization,5,Context or design
+EV-559,https://doi.org/10.1109/icdiss68238.2025.11320722,2025,DOI matched,Network and scheduling,System model or optimization,3,Paired levels
+EV-565,https://doi.org/10.1109/ipemc-ecceasia60879.2024.10567854,2024,DOI matched,Renewables and storage,System model or optimization,7,Direction or profile
+EV-566,https://doi.org/10.1109/tia.2023.3253817,2023,DOI matched,Network and scheduling,System model or optimization,8,Paired levels
+EV-572,https://doi.org/10.1109/icpes63746.2024.10856664,2024,DOI matched,Access and service,System model or optimization,5,Direction or profile
+EV-587,https://doi.org/10.1109/net-lc65482.2025.11071246,2025,DOI matched,Emissions,System model or optimization,5,Paired levels
+EV-599,https://doi.org/10.1016/j.renene.2024.120760,2024,DOI matched,Access and service,System model or optimization,12,Direction or profile
+EV-600,https://doi.org/10.1109/tia.2024.3494777,2024,DOI matched,Network and scheduling,System model or optimization,10,Reported magnitude
+EV-613,https://doi.org/10.1109/eeeic/icpseurope57605.2023.10194831,2023,DOI matched,Network and scheduling,System model or optimization,6,Context or design
+EV-614,https://doi.org/10.1109/icumt61075.2023.10333104,2023,DOI matched,Renewables and storage,Methods or demonstration,5-6,Hold claim
+EV-621,https://doi.org/10.1109/icpe59729.2023.10468806,2023,DOI matched,Network and scheduling,System model or optimization,5,Reported magnitude
+EV-622,https://doi.org/10.1109/icpst61417.2024.10602154,2024,DOI matched,Network and scheduling,System model or optimization,5,Context or design
+EV-627,https://doi.org/10.1016/j.apenergy.2022.119060,2022,DOI matched,Renewables and storage,System model or optimization,"1,15",Reported magnitude
+EV-630,https://doi.org/10.1109/icpre62586.2024.10768512,2024,DOI matched,Renewables and storage,System model or optimization,6,Reported magnitude
+EV-633,https://doi.org/10.1109/icsmartgrid61824.2024.10578113,2024,DOI matched,Network and scheduling,System model or optimization,3,Reported magnitude
+EV-634,https://doi.org/10.1109/wsc60868.2023.10407436,2023,Check version,Network and scheduling,System model or optimization,"5,11",Reported magnitude
+EV-638,https://doi.org/10.1016/j.est.2023.107305,2023,DOI matched,Network and scheduling,System model or optimization,10,Reported magnitude
+EV-641,https://doi.org/10.1109/lcsys.2025.3645214,2025,DOI matched,Access and service,System model or optimization,6,Context or design
+EV-648,https://doi.org/10.1109/tsg.2022.3160390,2022,DOI matched,Renewables and storage,System model or optimization,10,Reported magnitude
+EV-649,https://doi.org/10.1016/j.egycc.2024.100146,2024,DOI matched,Access and service,Spatial or survey,11,Reported magnitude
+EV-659,https://doi.org/10.1109/apsit63993.2025.11086104,2025,DOI matched,Network and scheduling,System model or optimization,5,Context or design
+EV-668,https://doi.org/10.1109/tte.2023.3275050,2023,Check version,Emissions,System model or optimization,9,Reported magnitude
+EV-672,https://doi.org/10.1109/iatmsi60426.2024.10503390,2024,DOI matched,Renewables and storage,Device or station model,5,Context or design
+EV-676,https://doi.org/10.1109/sces55490.2022.9887753,2022,DOI matched,Renewables and storage,Device or station model,5,Context or design
+EV-683,https://doi.org/10.1109/ictem56862.2023.10084262,2023,DOI matched,Network and scheduling,System model or optimization,5,Direction or profile
+EV-692,https://doi.org/10.1109/smartgridcomm57358.2023.10333882,2023,Check version,Network and scheduling,Trial or prototype,"1,3-6",Reported magnitude
+EV-699,https://doi.org/10.1109/sest57387.2023.10257387,2023,Check version,Network and scheduling,System model or optimization,6,Context or design
+EV-712,https://doi.org/10.1109/globconht56829.2023.10087674,2023,DOI matched,Network and scheduling,System model or optimization,6,Reported magnitude
+EV-720,https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169037,2025,DOI matched,Access and service,Spatial or survey,"3,5-6",Context or design
+EV-721,https://doi.org/10.1016/j.apenergy.2022.119901,2022,DOI matched,Network and scheduling,System model or optimization,9,Reported magnitude
+EV-731,https://doi.org/10.1016/j.scs.2024.105392,2024,DOI matched,Network and scheduling,System model or optimization,10,Direction or profile
+EV-736,https://doi.org/10.1109/tpwrs.2024.3428834,2024,DOI matched,Renewables and storage,System model or optimization,9,Reported magnitude
+EV-739,https://doi.org/10.1109/ciced63421.2024.10754282,2024,DOI matched,Network and scheduling,Inventory or profile,5,Context or design
+EV-753,https://doi.org/10.1109/isneet64164.2024.10956046,2024,DOI matched,Network and scheduling,System model or optimization,5-6,Hold claim
+EV-754,https://doi.org/10.1287/mnsc.2023.00850,2025,Check version,Network and scheduling,System model or optimization,28,Reported magnitude
+EV-756,https://doi.org/10.1016/j.resconrec.2022.106819,2022,DOI matched,Emissions,Inventory or profile,11,Reported magnitude
+EV-757,https://doi.org/10.1109/gridedge61154.2025.10887503,2025,DOI matched,Network and scheduling,System model or optimization,4,Reported magnitude
+EV-758,https://doi.org/10.1109/icpet59380.2023.10367483,2023,DOI matched,Emissions,System model or optimization,5,Context or design
+EV-762,https://doi.org/10.1016/j.jclepro.2022.135426,2022,DOI matched,Emissions,System model or optimization,9,Reported magnitude
+EV-766,https://doi.org/10.1109/cieec60922.2024.10583686,2024,DOI matched,Emissions,System model or optimization,5,Paired levels
+EV-773,https://doi.org/10.1109/aceee58657.2023.10239641,2023,DOI matched,Network and scheduling,System model or optimization,6,Reported magnitude
+EV-778,https://doi.org/10.1109/pset62496.2024.10808663,2024,DOI matched,Renewables and storage,Device or station model,5,Context or design
+EV-781,https://doi.org/10.1109/icis64839.2024.10887450,2024,DOI matched,Network and scheduling,System model or optimization,5,Context or design
+EV-783,https://doi.org/10.1109/tsg.2024.3424530,2024,DOI matched,Network and scheduling,System model or optimization,9,Reported magnitude
+EV-785,https://doi.org/10.1109/acpee56931.2023.10135600,2023,DOI matched,Network and scheduling,System model or optimization,4,Direction or profile
+EV-792,https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169171,2025,DOI matched,Network and scheduling,System model or optimization,4,Context or design
+EV-796,https://doi.org/10.1109/tia.2025.3544567,2025,DOI matched,Renewables and storage,Device or station model,10,Direction or profile
+EV-804,https://doi.org/10.1177/23998083241249322,2025,DOI matched,Access and service,Spatial or survey,13,Paired levels
+EV-817,https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169245,2025,DOI matched,Emissions,Inventory or profile,5,Direction or profile
+EV-819,https://doi.org/10.1109/aeees64634.2025.11020186,2025,DOI matched,Network and scheduling,System model or optimization,6,Context or design
+EV-820,https://doi.org/10.1109/icrera59003.2023.10269433,2023,DOI matched,Renewables and storage,Inventory or profile,5,Direction or profile
+EV-827,https://doi.org/10.1109/eeeic/icpseurope54979.2022.9854633,2022,DOI matched,Network and scheduling,System model or optimization,4,Context or design
+EV-833,https://doi.org/10.1109/pandafpe57779.2023.10140632,2023,DOI matched,Access and service,System model or optimization,5,Context or design
+EV-836,https://doi.org/10.1109/tia.2022.3186870,2022,DOI matched,Network and scheduling,System model or optimization,17,Direction or profile
+EV-839,https://doi.org/10.1109/wsc68292.2025.11339027,2025,Check version,Network and scheduling,System model or optimization,10,Direction or profile
+EV-844,https://doi.org/10.1016/j.trc.2023.104149,2023,DOI matched,Network and scheduling,System model or optimization,17,Reported magnitude
+EV-853,https://doi.org/10.1109/icirca65293.2025.11089579,2025,DOI matched,Access and service,Trial or prototype,6-7,Context or design
+EV-854,https://doi.org/10.1109/itsc60802.2025.11423251,2025,Check version,Access and service,Methods or demonstration,4,Hold claim
+EV-856,https://doi.org/10.1109/eem64765.2025.11050252,2025,Check version,Network and scheduling,Inventory or profile,5,Context or design
+EV-865,https://doi.org/10.1109/eem64765.2025.11050332,2025,Check version,Network and scheduling,Spatial or survey,3,Direction or profile
+EV-870,https://doi.org/10.1109/ias62731.2025.11061734,2025,DOI matched,Emissions,System model or optimization,5,Context or design
+EV-873,https://doi.org/10.1109/gridedge61154.2025.10887489,2025,DOI matched,Network and scheduling,System model or optimization,4,Reported magnitude
+EV-881,https://doi.org/10.1109/isgteurope64741.2025.11305610,2025,DOI matched,Renewables and storage,System model or optimization,5,Direction or profile
