@@ -1,23 +1,40 @@
-# Electric vehicle charging and the energy transition — interim systematic review replication package
+# Flexible electric vehicle charging: replication package
 
-H. Hamam · Version 1.0.0 · MIT · Review snapshot of 21 December 2026
+H. Hamam · Version 2.0.0 · MIT · Evidence snapshot of 22 December 2026
 
-Reproducible checks for an interim review of renewable integration, grid flexibility and equitable access. Includes aggregate screening counts, a provisional map of 131 reports and within-study numerical comparisons. No pooled effect is estimated.
+Data and code for the numerical comparisons in a critical review of flexible electric vehicle charging. The review asks how a reported benefit changes with the reference case, the accounting boundary and the service delivered to drivers.
 
-## What the numbers mean
+## Contents
 
-Of 883 screened records, 747 were referred for full-text assessment. Of these, 135 were assessed locally, 452 had platform listings with access still unverified and 160 lacked a retrieved report. The local decisions retained 131 and excluded four, including one provisional exclusion. The counts describe reports and may include multiple reports about one study.
+| File | Content |
+|---|---|
+| `Referrals.csv` | 747 reports referred for full-text assessment, with DOI, screening result, assessment group, status and use |
+| `EV009.csv` | Bills and emissions for four charging schedules in six fleet scenarios (Li et al. 2023, doi:10.1016/j.scs.2023.104708, Tables 6 and 7) |
+| `Grid.csv` | Reinforcement savings on the added cost and on the total cost (Heider et al. 2025, doi:10.1109/tia.2025.3532914) |
+| `Swap.csv` | Reported savings and savings recomputed from printed means (Zhou et al. 2025, doi:10.1109/iecon58223.2025.11221029) |
+| `replicate.py` | Recomputes the results below |
+| `Hamam_EV_Charging_v2.ipynb` | The same checks as a notebook |
 
-## Reproduction
+## Run
 
-Run `python3 replicate.py` with Python 3.9 or later and assertions enabled. No network connection or external libraries are needed. Alternatively, run all cells of `Hamam_EV_Charging_v1.ipynb` in a Python 3 kernel. The notebook embeds the same data and can be used independently.
+`python3 replicate.py`, with Python 3.9 or later. No other library or network connection is needed. For the notebook, keep the CSV files in the same folder.
 
-## Data guide
+## What the script recomputes
 
-- **flow.json** contains aggregate counts. Rows and columns of the paired matrix represent the first and second assessments, respectively, each ordered include then exclude. Agreement is calculated before adjudication.
-- **Evidence131.csv** links report IDs to indexed DOIs, years, file checks, topics, designs, page counts and evidence use. A DOI match establishes file identity only. Thirteen versions remain to be checked. “Hold claim” withholds a particular finding from synthesis.
-- **Contrasts.csv** contains 29 within-report comparisons. Read the reference, unit and boundary together. Differences between percentages are percentage points. A tabulated contrast can be checked arithmetically even if its interpretation remains on hold.
-- **EV009.csv** compares four strategies within each day and fleet combination against strategy 1. **Grid.csv** rescales EV-031 savings from incremental to total investment using 88.4 / 188.4.
-- **Swap.csv** compares EV-206 printed savings with ratios of displayed means. Rounding and averaging procedures can affect agreement. A discrepancy alone does not establish a reporting error.
+- Report counts by status, use and source
+- Emissions valuations at which the preferred charging schedule changes, and the extra cost that would reverse the choice
+- Grid savings expressed on the added cost and on the total budget
+- Differences between averaged savings and savings from averaged levels
+- Bounds on the share of charging requests that meet access, time and grid conditions together
 
-The checks reproduce calculations from supplied inputs. Independent assessment of extraction accuracy requires consulting the primary reports via their DOI links. No article PDFs, individual reviewer votes or correspondence are distributed. The MIT license covers original contributions. Source publications retain their own rights.
+## Reading the data
+
+Of 883 screened records, 747 were referred. At the snapshot date 160 reports were retained, 45 excluded and one was unresolved. The other 541 had no final eligibility decision, so the set is not exhaustive and no pooled effect is estimated.
+
+Language models completed many of the screening assessments. An author recorded the final decisions. The agreement between assessments should not be read as agreement between human reviewers.
+
+The script reproduces calculations from the supplied inputs. Checking the extraction itself requires the primary reports. No article PDFs or individual assessment forms are distributed. The MIT licence covers the original contributions here, and the source publications keep their own rights.
+
+## Changes from version 1.0.0
+
+The register now covers all 747 referrals and reflects the outcome audit, which replaced the earlier map of 131 reports. The switching values, cost margins and feasibility bounds are new. Version 1.0.0 remains available under its tag.

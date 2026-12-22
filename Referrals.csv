@@ -1,0 +1,748 @@
+ID,Screen,Source,Group,Status,Use,DOI
+EV-001,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en19184306
+EV-003,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/hora58378.2023.10156797
+EV-005,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/rpg2.70391
+EV-006,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sest67798.2026.11712433
+EV-007,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.13044/j.sdsen.d3.0684
+EV-008,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1049/icp.2022.2712
+EV-009,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.scs.2023.104708
+EV-010,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.54097/pb8kb404
+EV-011,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2022.12.139
+EV-013,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.11591/eei.v14i6.10728
+EV-014,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sefet69291.2026.11687157
+EV-015,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.54254/2755-2721/2026.ka30044
+EV-016,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.solcom.2026.100166
+EV-017,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41467-025-60091-y
+EV-018,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/isgteurope56780.2023.10407696
+EV-019,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1016/j.engappai.2026.115659
+EV-020,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icesep70386.2026.11607955
+EV-021,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.est.2024.114137
+EV-022,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ictmim68190.2026.11506948
+EV-023,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.18133833
+EV-024,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijepes.2025.111002
+EV-025,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/npec66512.2025.11450150
+EV-026,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.17051/njipst/01.03.04
+EV-027,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.22214/ijraset.2023.49504
+EV-028,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.apenergy.2025.126713
+EV-029,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/spies63782.2024.10982869
+EV-031,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tia.2025.3532914
+EV-032,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en17010047
+EV-033,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.esr.2026.102051
+EV-034,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/saupec65723.2025.10944473
+EV-035,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.29327/1842969.1-523
+EV-036,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/eem54602.2022.9921051
+EV-037,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.apenergy.2024.122904
+EV-038,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trip.2024.101214
+EV-039,Maybe,No DOI,First reconsideration,Include,Retain,
+EV-040,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/iecon58223.2025.11221672
+EV-041,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/southeastcon52093.2024.10500174
+EV-042,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.48047/ks4y0356
+EV-043,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1093/ce/zkac035
+EV-044,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sest57387.2023.10257539
+EV-045,Maybe,No DOI,Retrieval queue,Pending,,
+EV-046,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.enconman.2025.120996
+EV-047,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj13090168
+EV-048,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en17081963
+EV-049,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2026.105268
+EV-050,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s44246-026-00280-6
+EV-051,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1016/j.apenergy.2024.123549
+EV-052,Maybe,No DOI,Retrieval queue,Pending,,
+EV-053,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41467-025-64979-7
+EV-054,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2022.120541
+EV-056,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/tsg.2025.3595577
+EV-057,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/acpee60788.2024.10532435
+EV-058,Include,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/iavvc61942.2025.11219506
+EV-059,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2024.123990
+EV-060,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1371/journal.pone.0307810
+EV-061,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.51316/jst.192.ssad.2026.36.3.3
+EV-062,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/stpec66316.2025.11491013
+EV-063,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2022.0648
+EV-064,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.48175/ijarsct-32712
+EV-066,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijepes.2022.108094
+EV-067,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en18092305
+EV-068,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.36548/jtcsst.2022.1.005
+EV-069,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icepg67373.2025.11466616
+EV-070,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2024.131635
+EV-071,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.adapen.2025.100227
+EV-072,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/access.2024.3459053
+EV-073,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2024.01.003
+EV-074,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/cieec69682.2026.11572354
+EV-075,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2023.0444
+EV-076,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1007/s12273-025-1346-3
+EV-077,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/peeiacon63629.2024.10799943
+EV-078,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.2495/eq-v7-n2-101-113
+EV-079,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/pedstc65486.2025.10911988
+EV-080,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.19731722
+EV-081,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s00202-023-01763-0
+EV-083,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.enpol.2025.114495
+EV-084,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.70267/mseac.2026200210
+EV-085,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/itecasia-pacific63159.2024.10738604
+EV-086,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.25081/imrj.2022.v12.7544
+EV-087,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.crsus.2025.100486
+EV-088,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.enconman.2022.115532
+EV-089,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/psesg69490.2026.11544537
+EV-090,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/iccep57914.2023.10247391
+EV-091,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2023.121058
+EV-092,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/978-981-19-8769-4_13
+EV-093,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3389/fenrg.2022.961734
+EV-094,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/icscna58489.2023.10370707
+EV-096,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.3390/en16248086
+EV-097,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ie2c69620.2026.11663053
+EV-098,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en16062753
+EV-099,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/9781394167319.ch14
+EV-100,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3389/fenrg.2022.922384
+EV-101,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/sti64222.2024.10951070
+EV-102,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.23919/splitech70133.2026.11685659
+EV-103,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/powertech59965.2025.11180223
+EV-104,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en19041041
+EV-106,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1088/1742-6596/2237/1/012011
+EV-107,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/su18010497
+EV-109,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.isci.2025.113368
+EV-111,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.segan.2022.100991
+EV-112,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/naps66256.2025.11272387
+EV-113,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ojia.2026.3707895
+EV-114,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.adapen.2024.100195
+EV-115,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.etran.2022.100180
+EV-116,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/parc59193.2024.10486230
+EV-117,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su16156464
+EV-118,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.35940/ijrte.f8200.13060325
+EV-119,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.sftr.2026.102184
+EV-120,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.3389/fenrg.2024.1519963
+EV-121,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2022.2964
+EV-122,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.18677625
+EV-123,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.64252/16vxxt05
+EV-124,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/app12094323
+EV-125,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.23919/splitech70133.2026.11685575
+EV-128,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/isie54533.2024.10595780
+EV-129,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s12652-023-04518-8
+EV-130,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2025.4150
+EV-131,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2025.0224
+EV-132,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2025.136236
+EV-133,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.56042/ijpap.v63i10.19539
+EV-134,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/acpee64358.2025.11041554
+EV-135,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.47363/jeast/2023(5)216
+EV-136,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s42835-024-01797-9
+EV-139,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su16146196
+EV-140,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trpro.2023.11.039
+EV-141,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/smartgridcomm52983.2022.9960988
+EV-144,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su17093887
+EV-145,Maybe,Other DOI,Initial local,Exclude,,https://doi.org/10.1016/j.jpowsour.2023.233545
+EV-146,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.19816632
+EV-147,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/icopesa61191.2024.10743432
+EV-148,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/ssdee64538.2025.10968663
+EV-149,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s00202-024-02619-x
+EV-150,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.48175/ijarsct-32323
+EV-153,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.22214/ijraset.2026.83022
+EV-154,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.23919/icems66262.2025.11317022
+EV-155,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/sceecs61402.2024.10481876
+EV-156,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en17164194
+EV-157,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.rser.2024.114767
+EV-158,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.rtbm.2026.101840
+EV-159,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/naps66256.2025.11272356
+EV-160,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/wevj17020101
+EV-162,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/electronics15051097
+EV-163,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/eee-am66675.2025.11473782
+EV-165,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ecmx.2025.101312
+EV-166,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj16030121
+EV-167,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/etfg55873.2023.10408340
+EV-168,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2022.119920
+EV-169,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/sceecs64059.2025.10940653
+EV-170,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.etran.2024.100323
+EV-171,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/ispec59716.2024.10892435
+EV-172,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2023.103776
+EV-173,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/3ict64318.2024.10824650
+EV-175,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/icsmartgrid61824.2024.10578147
+EV-176,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2025.126147
+EV-177,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2025.108978
+EV-178,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2023.0920
+EV-179,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.xcrp.2025.102616
+EV-180,Maybe,No DOI,Model proposals only,Pending,,
+EV-181,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.prime.2025.101136
+EV-182,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1049/icp.2022.2716
+EV-183,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.56028/aetr.14.1.1577.2025
+EV-184,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/wevj13110218
+EV-185,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2024.3754
+EV-186,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2023.2684
+EV-187,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.trd.2023.103918
+EV-188,Include,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2024.3490434
+EV-189,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/vppc55846.2022.10003274
+EV-190,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/pesgm52003.2023.10252603
+EV-191,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/esars-itec57127.2023.10114889
+EV-192,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1186/s40537-025-01359-4
+EV-193,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/isgteurope56780.2023.10407761
+EV-194,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/icopesa56898.2023.10140519
+EV-195,Maybe,IEEE,First reconsideration,Include,Retain,https://doi.org/10.1109/pesgm52009.2025.11225056
+EV-196,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/iccsp64183.2025.11088774
+EV-198,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.trd.2024.104123
+EV-199,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2023.103990
+EV-201,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1061/jupddm.upeng-5865
+EV-202,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trip.2025.101696
+EV-203,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/sgse66281.2025.11200192
+EV-204,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/upec65436.2025.11279746
+EV-205,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2025.125303
+EV-206,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/iecon58223.2025.11221029
+EV-207,Include,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/icgeps69938.2026.11522208
+EV-208,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/wf-iot64238.2025.11270770
+EV-209,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/gtdasia60461.2025.11313269
+EV-210,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/icips67876.2025.11332153
+EV-211,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.3390/en19102398
+EV-213,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/iccep65222.2025.11143696
+EV-214,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.22437/jiituj.v10i3.56016
+EV-215,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/wsc57314.2022.10015432
+EV-216,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.33564/ijeast.2022.v07i03.012
+EV-217,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/iconat53423.2022.9725855
+EV-218,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj16060312
+EV-219,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/iccsdfai70505.2026.11647892
+EV-220,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en15176106
+EV-222,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.6180/jase.202302_26(2).0011
+EV-223,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.prime.2023.100196
+EV-224,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ecti-con68836.2026.11608638
+EV-225,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1088/2631-8695/aea806
+EV-226,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sest67798.2026.11712530
+EV-227,Maybe,Other DOI,First reconsideration,Include,Retain with limits,https://doi.org/10.1016/j.compenvurbsys.2026.102457
+EV-229,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ceege66246.2025.11182436
+EV-230,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.energy.2023.128983
+EV-231,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/pesgm52009.2025.11225742
+EV-233,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.eswa.2023.119801
+EV-234,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.2139/ssrn.4760720
+EV-235,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2022.0899
+EV-237,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-025-10391-6
+EV-238,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en16227628
+EV-239,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.26418/elkha.v18i1.104543
+EV-241,Include,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2026.3659818
+EV-242,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2026.128638
+EV-243,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.rineng.2025.108217
+EV-244,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.tranpol.2025.103970
+EV-245,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.1038/s44333-024-00004-6
+EV-246,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/aeees56888.2023.10114276
+EV-247,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2022.119513
+EV-249,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.jclepro.2024.141019
+EV-250,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/uralcon62137.2024.10718911
+EV-253,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icesep66633.2025.11155628
+EV-254,Include,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tits.2022.3166781
+EV-255,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/wevj16050278
+EV-256,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.apenergy.2024.122931
+EV-257,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.rineng.2025.106456
+EV-259,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/urbansci10090514
+EV-260,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/wevj16010043
+EV-261,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.47611/jsrhs.v12i3.4981
+EV-263,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.3390/en18164284
+EV-264,Maybe,No DOI,Retrieval queue,Pending,,
+EV-265,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2025.4135
+EV-266,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1371/journal.pone.0297376
+EV-268,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/epee63731.2024.10875446
+EV-269,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/9781394261727.ch1
+EV-271,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.66669/cineforum.v66is6.1635
+EV-272,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.31875/2410-2199.2022.09.09
+EV-273,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/swc57546.2023.10448563
+EV-275,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/itec63604.2025.11098139
+EV-276,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/eeps68057.2025.11351845
+EV-277,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/electricity3040028
+EV-278,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.63075/g7092649
+EV-280,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/eaic66483.2025.11101434
+EV-281,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/978-3-658-41439-9_12
+EV-282,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/eebda56825.2023.10090819
+EV-284,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tia.2026.3656151
+EV-285,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1371/journal.pone.0309302
+EV-286,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.scs.2024.105409
+EV-287,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.energy.2025.135834
+EV-288,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/vppc55846.2022.10003275
+EV-291,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1080/15568318.2025.2505187
+EV-292,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/isgteurope64741.2025.11305494
+EV-293,Maybe,IEEE,First reconsideration,Include,Retain,https://doi.org/10.1109/ojvt.2025.3581803
+EV-294,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1145/3670653.3670677
+EV-295,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.apenergy.2022.120259
+EV-296,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.est.2024.113765
+EV-297,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.1016/j.segan.2022.100738
+EV-298,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijepes.2026.111757
+EV-299,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ei264398.2024.10991850
+EV-300,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.32604/ee.2025.069576
+EV-301,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en15238905
+EV-302,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/compas60761.2024.10796091
+EV-303,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.62110/sciencein.jist.2025.v13.1131
+EV-304,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en16073195
+EV-305,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icsmartgrid70882.2026.11680712
+EV-306,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/resem57584.2023.10236206
+EV-307,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ic_aset69920.2026.11502465
+EV-308,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icsmartgrid61824.2024.10578284
+EV-309,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-025-28410-x
+EV-310,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icces54183.2022.9835900
+EV-311,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/egrid57376.2022.9990019
+EV-312,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2022.0884
+EV-313,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icpeices62430.2024.10719359
+EV-314,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icsgge64667.2025.10984509
+EV-315,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sparc61891.2024.10829338
+EV-316,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/en17112718
+EV-317,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/iaecst64597.2024.11118066
+EV-318,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-026-40839-2
+EV-320,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj17090468
+EV-321,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icit68548.2026.11577704
+EV-322,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.nxener.2026.100917
+EV-323,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/est2.70077
+EV-325,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/isgtmiddleeast56437.2023.10078655
+EV-328,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/naps56150.2022.10012206
+EV-329,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2023.3137
+EV-330,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/iaecst64597.2024.11118036
+EV-331,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ictem56862.2023.10084146
+EV-332,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.53469/wjimt.2024.07(06).12
+EV-333,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.46855/energy-proceedings-10519
+EV-334,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.22144/ctujoisd.2025.014
+EV-335,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.segan.2022.100989
+EV-336,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijepes.2025.111000
+EV-337,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1021/acs.est.5c06944
+EV-338,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2026.128478
+EV-339,Maybe,IEEE,First reconsideration,Include,Retain with limits,https://doi.org/10.1109/powertech59965.2025.11180392
+EV-340,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.47709/ijmdsa.v2i2.3322
+EV-341,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.asej.2022.102046
+EV-342,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1186/s40068-023-00293-9
+EV-343,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s44333-026-00125-0
+EV-345,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.2172/3009272
+EV-346,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1177/00187208231215242
+EV-347,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.3929/ethz-c-000802651
+EV-349,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1049/icp.2022.0871
+EV-350,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2025.104788
+EV-351,Maybe,Other DOI,Second reconsideration,Unresolved,,https://doi.org/10.33322/dvpg3e90
+EV-352,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.renene.2025.122441
+EV-353,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icsmartgrid70882.2026.11680917
+EV-354,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41467-024-49481-w
+EV-356,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/iceamst67459.2025.11335616
+EV-359,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.isci.2023.105937
+EV-360,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s00202-023-02044-6
+EV-361,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/spert67079.2025.11469654
+EV-362,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1088/1748-9326/ae2597
+EV-363,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/specon61254.2024.10537374
+EV-364,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.egyr.2025.03.002
+EV-365,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijepes.2024.110435
+EV-366,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2023.3258859
+EV-367,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/giest66547.2025.11387658
+EV-369,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/wevj16110615
+EV-370,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/itec-india67626.2025.11439592
+EV-372,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2024.2067
+EV-373,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41560-022-01105-7
+EV-376,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1016/j.apenergy.2024.123210
+EV-377,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/9781119771739.ch3
+EV-379,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ecmx.2025.100974
+EV-382,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2025.2137
+EV-383,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.scs.2024.105272
+EV-384,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.48441/4427.3347.2
+EV-385,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/en18164283
+EV-386,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/wevj17030120
+EV-387,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/pset62496.2024.10808970
+EV-388,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/pesgm51994.2024.10689235
+EV-390,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.cstp.2026.101984
+EV-391,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.tbs.2026.101328
+EV-393,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.67698/pjpcr.2026.0147
+EV-394,Maybe,Other DOI,First reconsideration,Include,Retain with limits,https://doi.org/10.1016/j.scs.2024.106018
+EV-395,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jtrangeo.2025.104473
+EV-396,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.1016/j.enpol.2024.114375
+EV-397,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1057/s41599-026-06910-z
+EV-398,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2026.105436
+EV-399,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5593/sgem2025v/4.2/s20.90
+EV-400,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/pesgm52009.2025.11225538
+EV-401,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/app15179716
+EV-402,Include,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/tia.2024.3477426
+EV-403,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trip.2024.101263
+EV-405,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.tej.2022.107096
+EV-407,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jtrangeo.2025.104453
+EV-408,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.urbmob.2026.100289
+EV-409,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.erss.2024.103622
+EV-410,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1016/j.erss.2025.103965
+EV-411,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2026.142668
+EV-412,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s44458-026-00133-8
+EV-415,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/scems56272.2022.9990052
+EV-416,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tte.2025.3571903
+EV-417,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.trd.2023.103848
+EV-418,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/eleco64362.2024.10847258
+EV-419,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tte.2023.3296964
+EV-420,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.segy.2025.100190
+EV-421,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tia.2023.3285200
+EV-422,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1088/2634-4505/ade0e6
+EV-423,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.rser.2023.114214
+EV-424,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.segan.2022.100973
+EV-425,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/rpg2.70086
+EV-426,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ei268505.2025.11425373
+EV-427,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2025.3526736
+EV-428,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/stg2.70001
+EV-429,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2023.1063
+EV-430,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1021/acs.est.6c03971
+EV-432,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.segan.2023.101120
+EV-433,Include,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tste.2026.3674753
+EV-434,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/electronics15184294
+EV-436,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj14120327
+EV-438,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1021/acs.est.1c06231
+EV-439,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en18040895
+EV-440,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.20508/ijsmartgrid.v6i3.252.g240
+EV-441,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.24084/eqj25-437
+EV-442,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.32604/ee.2025.066577
+EV-443,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/itec63604.2025.11097974
+EV-444,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2025.3584453
+EV-447,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en16196835
+EV-448,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en16093853
+EV-450,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/iemecon56962.2023.10092305
+EV-451,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.segy.2026.100253
+EV-452,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/est2.70415
+EV-453,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.69766/gcni2656
+EV-454,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2024.124101
+EV-455,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ic-etite58242.2024.10493556
+EV-457,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.59256/ijire.20250602020
+EV-459,Maybe,No DOI,Retrieval queue,Pending,,
+EV-460,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.energy.2023.128332
+EV-462,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ei259745.2023.10512609
+EV-463,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tii.2022.3146292
+EV-465,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2024.132068
+EV-466,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icpset66018.2025.11160121
+EV-467,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2022.0900
+EV-468,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.14445/23488379/ijeee-v12i9p110
+EV-469,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en19061466
+EV-470,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tii.2025.3574435
+EV-473,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.energy.2023.128494
+EV-474,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.55041/ijsmt.v2i6.022
+EV-475,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1155/er/9520314
+EV-476,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icecet58911.2023.10389438
+EV-477,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/itec55900.2023.10186933
+EV-478,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.geits.2025.100296
+EV-479,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/npsc57038.2022.10069494
+EV-480,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.38124/ijisrt/26aug556
+EV-481,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.enconman.2023.117571
+EV-482,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.scs.2025.106771
+EV-483,Include,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/access.2022.3149758
+EV-484,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.2478/bhee-2026-0001
+EV-485,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2024.01.004
+EV-487,Maybe,No DOI,Retrieval queue,Pending,,
+EV-488,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jpowsour.2023.233961
+EV-491,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/978-3-658-41439-9_3
+EV-492,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/repc49397.2023.00020
+EV-493,Maybe,Other DOI,First reconsideration,Exclude,,https://doi.org/10.1088/2634-4505/acde06
+EV-494,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.23860/thesis-2650
+EV-495,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/electricity3030017
+EV-496,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1088/1742-6596/2786/1/012017
+EV-497,Include,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.segan.2022.100972
+EV-498,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.2172/3000254
+EV-499,Maybe,No DOI,Second reconsideration,Exclude,,
+EV-500,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.1038/s41598-024-83309-3
+EV-502,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ispec58282.2023.10403007
+EV-503,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.apenergy.2022.118704
+EV-504,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.2172/1870157
+EV-505,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.51414/sei2022.020
+EV-506,Maybe,Other DOI,First reconsideration,Exclude,,https://doi.org/10.1016/j.ets.2024.100004
+EV-508,Maybe,No DOI,Retrieval queue,Pending,,
+EV-509,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icrera62673.2024.10815116
+EV-510,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2022.126465
+EV-512,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.compeleceng.2024.109317
+EV-513,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.enbuild.2023.113261
+EV-514,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.segan.2023.101195
+EV-515,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/isgteurope56780.2023.10407562
+EV-517,Maybe,No DOI,Retrieval queue,Pending,,
+EV-518,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.24084/eqj24.440
+EV-519,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.enss.2025.07.007
+EV-520,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/eem68581.2026.11589604
+EV-521,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.est.2023.109052
+EV-522,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/enc2.12080
+EV-523,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jclepro.2025.147336
+EV-524,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/stpes54845.2022.10006608
+EV-526,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/electronics15194480
+EV-528,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.18399373
+EV-529,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.12096/j.2096-4528.pgt.260210
+EV-530,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icteasd57136.2023.10584856
+EV-531,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.est.2023.108565
+EV-532,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icredg58341.2023.10092112
+EV-533,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en15062137
+EV-534,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ne-iecce64154.2025.11183333
+EV-536,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icgea64602.2025.11009954
+EV-537,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.geits.2025.100333
+EV-538,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1155/er/5529610
+EV-540,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.3386/w35086
+EV-541,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.segan.2026.102205
+EV-543,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.33093/ijoras.2026.8.1.12
+EV-544,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2025.138845
+EV-545,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.rser.2021.111969
+EV-546,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/reepe63962.2025.10971040
+EV-547,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/electronics14234557
+EV-548,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.geits.2025.100283
+EV-549,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2024.3450799
+EV-550,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/igessc55810.2022.9955326
+EV-551,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icsmartgrid70882.2026.11680973
+EV-552,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-025-07338-2
+EV-553,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en15072447
+EV-554,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/eurocon56442.2023.10198994
+EV-555,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijepes.2022.108671
+EV-557,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ias54023.2022.9939886
+EV-558,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1088/1755-1315/1199/1/012013
+EV-559,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/icdiss68238.2025.11320722
+EV-560,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/iccsp68173.2026.11539526
+EV-561,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/9781119790402.ch14
+EV-562,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2023.2700
+EV-563,Maybe,No DOI,Retrieval queue,Pending,,
+EV-564,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2025.127078
+EV-565,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/ipemc-ecceasia60879.2024.10567854
+EV-566,Include,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tia.2023.3253817
+EV-567,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.conengprac.2025.106289
+EV-568,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2024.104222
+EV-569,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.epsr.2022.109107
+EV-570,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.tej.2023.107275
+EV-571,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.3390/wevj17060305
+EV-572,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/icpes63746.2024.10856664
+EV-573,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/itsc60802.2025.11423065
+EV-574,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2025.1613
+EV-575,Include,Other DOI,Initial local,Exclude,,https://doi.org/10.1287/mnsc.2024.08524
+EV-576,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1080/12265934.2026.2724069
+EV-577,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su141912077
+EV-579,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3389/fenrg.2024.1396899
+EV-582,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.etran.2024.100389
+EV-583,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.3390/wevj17060291
+EV-584,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.3390/cleantechnol8040115
+EV-585,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.24857/rgsa.v18n7-176
+EV-586,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1088/2634-4505/ae7630
+EV-587,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/net-lc65482.2025.11071246
+EV-588,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.2298/tsci231020289l
+EV-589,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icsge68440.2025.11441651
+EV-590,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en18071639
+EV-591,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2025.139302
+EV-592,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en17194994
+EV-593,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en18133462
+EV-594,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.24874/pes.si.01.017
+EV-595,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.3390/en16020762
+EV-596,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su17146357
+EV-597,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1021/acs.est.4c13270
+EV-598,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/pesim67009.2026.11438874
+EV-599,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.renene.2024.120760
+EV-600,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tia.2024.3494777
+EV-601,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2022.0672
+EV-602,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3389/fenrg.2024.1403883
+EV-603,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/eng2.70007
+EV-606,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.scs.2024.105290
+EV-608,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.3390/en18226043
+EV-609,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1088/1742-6596/2849/1/012012
+EV-611,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.21608/ijeasou.2024.373457
+EV-612,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2026.128360
+EV-613,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/eeeic/icpseurope57605.2023.10194831
+EV-614,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/icumt61075.2023.10333104
+EV-615,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.12700/aph.22.11.2025.11.8
+EV-616,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.rineng.2025.106657
+EV-617,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.23919/ipec-nagasaki2026-ec64663.2026.11597452
+EV-618,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su17178009
+EV-619,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/gtd2.13046
+EV-621,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/icpe59729.2023.10468806
+EV-622,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/icpst61417.2024.10602154
+EV-623,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su172310862
+EV-624,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sges70879.2026.11662553
+EV-625,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ciees66347.2025.11300187
+EV-626,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/ei268505.2025.11425333
+EV-627,Include,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.apenergy.2022.119060
+EV-628,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.est.2024.112388
+EV-629,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jclepro.2026.149459
+EV-630,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/icpre62586.2024.10768512
+EV-631,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/pr11051532
+EV-633,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/icsmartgrid61824.2024.10578113
+EV-634,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/wsc60868.2023.10407436
+EV-635,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.2478/ecce-2023-0001
+EV-636,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/en15041321
+EV-637,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en15082947
+EV-638,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.est.2023.107305
+EV-639,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-024-77662-6
+EV-641,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/lcsys.2025.3645214
+EV-643,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2026.105433
+EV-645,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2026.105577
+EV-648,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tsg.2022.3160390
+EV-649,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.egycc.2024.100146
+EV-651,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trpro.2023.11.017
+EV-652,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1093/ooenergy/oiad001
+EV-653,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.1016/j.crsus.2026.100786
+EV-655,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.7551/mitpress/15841.001.0001
+EV-656,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.1553/giscience2023_01_s83
+EV-658,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trc.2025.105141
+EV-659,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/apsit63993.2025.11086104
+EV-660,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.esr.2026.102150
+EV-661,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.urbmob.2022.100019
+EV-662,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1111/geoj.12570
+EV-663,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.3390/en15249396
+EV-664,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/idciot67589.2026.11455659
+EV-666,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.3390/en18174679
+EV-667,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj17100496
+EV-668,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tte.2023.3275050
+EV-669,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su16145883
+EV-671,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2025.137541
+EV-672,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/iatmsi60426.2024.10503390
+EV-673,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.etran.2022.100198
+EV-674,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.55041/ijsrem61317
+EV-675,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2024.3399124
+EV-676,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/sces55490.2022.9887753
+EV-677,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2026.109701
+EV-678,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icsft66733.2026.11507041
+EV-679,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.34746/svzs-2v23
+EV-680,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2022.125180
+EV-683,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/ictem56862.2023.10084262
+EV-684,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2026.109141
+EV-687,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icps67768.2026.11712995
+EV-688,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.csite.2022.102297
+EV-689,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1051/e3sconf/202456102023
+EV-690,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.24406/publica-fhg-297238
+EV-691,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2021.2526
+EV-692,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/smartgridcomm57358.2023.10333882
+EV-693,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1186/s42162-025-00538-0
+EV-694,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sest67798.2026.11712476
+EV-695,Maybe,No DOI,Retrieval queue,Pending,,
+EV-696,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2022.120030
+EV-698,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1080/03155986.2026.2700095
+EV-699,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/sest57387.2023.10257387
+EV-700,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en17092037
+EV-701,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.segan.2026.102443
+EV-702,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.22413/ijastems/2025/v11/i1/3
+EV-703,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jtrangeo.2025.104488
+EV-704,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.treng.2025.100309
+EV-705,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1016/j.scs.2026.107491
+EV-707,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.32866/001c.125835
+EV-708,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1061/jupddm.upeng-5713
+EV-709,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jtrangeo.2025.104530
+EV-710,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijtst.2025.05.008
+EV-711,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/en16041592
+EV-712,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/globconht56829.2023.10087674
+EV-713,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/batteries12070243
+EV-714,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.23860/diss-jonas-tim-2022
+EV-717,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1177/03611981241244798
+EV-720,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169037
+EV-721,Maybe,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.apenergy.2022.119901
+EV-722,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.2172/2293486
+EV-723,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.2172/2432350
+EV-724,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/pesgm48719.2022.9917194
+EV-725,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.scs.2025.106314
+EV-726,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.tranpol.2024.01.022
+EV-728,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2023.1130
+EV-730,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.urbmob.2025.100174
+EV-731,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.scs.2024.105392
+EV-733,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ejor.2025.04.031
+EV-734,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/vppc60535.2023.10403351
+EV-735,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj15040175
+EV-736,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tpwrs.2024.3428834
+EV-737,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.14498/tech.2025.3.6
+EV-738,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su162310783
+EV-739,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/ciced63421.2024.10754282
+EV-741,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.enpol.2026.115656
+EV-743,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.etran.2024.100326
+EV-744,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jtrangeo.2025.104328
+EV-745,Maybe,IEEE,Second reconsideration,Include,Retain,https://doi.org/10.1109/access.2023.3330833
+EV-747,Maybe,Other DOI,First reconsideration,Include,Retain with limits,https://doi.org/10.1016/j.scs.2022.103978
+EV-748,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1061/9780784486207.024
+EV-749,Maybe,No DOI,Model proposals only,Pending,,
+EV-750,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2025.104605
+EV-752,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ets.2025.100039
+EV-753,Include,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/isneet64164.2024.10956046
+EV-754,Include,Other DOI,Initial local,Include,Retain,https://doi.org/10.1287/mnsc.2023.00850
+EV-755,Maybe,Other DOI,Second reconsideration,Exclude,,https://doi.org/10.46254/an16.20260075
+EV-756,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.resconrec.2022.106819
+EV-757,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/gridedge61154.2025.10887503
+EV-758,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/icpet59380.2023.10367483
+EV-759,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj15050197
+EV-761,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/wevj14100274
+EV-762,Maybe,Other DOI,Initial local,Include,Retain,https://doi.org/10.1016/j.jclepro.2022.135426
+EV-763,Maybe,No DOI,Retrieval queue,Pending,,
+EV-764,Maybe,IEEE,Model proposals only,Pending,,https://doi.org/10.1109/sest53650.2022.9898502
+EV-765,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1371/journal.pone.0345748
+EV-766,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/cieec60922.2024.10583686
+EV-767,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1541/ieejias.144.523
+EV-768,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su172310788
+EV-769,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s40866-024-00206-4
+EV-770,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2026.105402
+EV-771,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/tsg.2022.3219403
+EV-772,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2026.1564
+EV-773,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/aceee58657.2023.10239641
+EV-775,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2022.3220671
+EV-776,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.5755/j02.eie.31238
+EV-777,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.csite.2025.105937
+EV-778,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/pset62496.2024.10808663
+EV-780,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1063/5.0119613
+EV-781,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/icis64839.2024.10887450
+EV-782,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1038/s44458-026-00037-7
+EV-783,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tsg.2024.3424530
+EV-784,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/978-3-031-53025-8_38
+EV-785,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/acpee56931.2023.10135600
+EV-787,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/stpec66316.2025.11490433
+EV-789,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/buildings14082546
+EV-790,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.11591/eei.v13i4.8027
+EV-791,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1155/er/5895887
+EV-792,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169171
+EV-793,Maybe,Other DOI,Second reconsideration,Include,Retain with limits,https://doi.org/10.3390/wevj17050274
+EV-794,Maybe,No DOI,Retrieval queue,Pending,,
+EV-795,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.ijepes.2025.111466
+EV-796,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/tia.2025.3544567
+EV-797,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.12677/ojtt.2024.135037
+EV-798,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2025.105089
+EV-799,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2025.105081
+EV-800,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-024-83579-x
+EV-801,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj16010021
+EV-802,Maybe,Other DOI,First reconsideration,Include,Retain with limits,https://doi.org/10.1088/2753-3751/adf2af
+EV-803,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.treng.2022.100135
+EV-804,Include,Other DOI,Initial local,Include,Retain,https://doi.org/10.1177/23998083241249322
+EV-805,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/icoei68323.2026.11541646
+EV-807,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.cstp.2025.101435
+EV-808,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.24406/publica-fhg-294863
+EV-809,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1111/jiec.13263
+EV-810,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.trd.2022.103177
+EV-812,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2022.08.107
+EV-813,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2022.02.302
+EV-814,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trpro.2023.11.045
+EV-815,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2023.127211
+EV-816,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trc.2022.103881
+EV-817,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169245
+EV-818,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en18040854
+EV-819,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/aeees64634.2025.11020186
+EV-820,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/icrera59003.2023.10269433
+EV-821,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/978-981-99-8007-9_6
+EV-822,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.37391/ijeer.120135
+EV-823,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.energy.2024.132833
+EV-824,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/ciem67454.2025.11284665
+EV-825,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/978-3-031-89444-2_105
+EV-826,Include,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.54337/ijsepm.9825
+EV-827,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/eeeic/icpseurope54979.2022.9854633
+EV-828,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1063/5.0265230
+EV-829,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/su18189403
+EV-830,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2025.3604097
+EV-831,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.apenergy.2026.128960
+EV-832,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj17010048
+EV-833,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/pandafpe57779.2023.10140632
+EV-834,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1007/s00202-024-02525-2
+EV-835,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3934/ctr.2026001
+EV-836,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/tia.2022.3186870
+EV-837,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/gec55014.2022.9987046
+EV-838,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2022.103430
+EV-839,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/wsc68292.2025.11339027
+EV-841,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.treng.2025.100325
+EV-842,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/isgteurope62998.2024.10863525
+EV-844,Include,Other DOI,Initial local,Include,Retain with limits,https://doi.org/10.1016/j.trc.2023.104149
+EV-845,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.23019096
+EV-846,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.scs.2023.104962
+EV-847,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/isgteurope56780.2023.10408515
+EV-848,Maybe,Other DOI,Second reconsideration,Include,Retain,https://doi.org/10.3390/pr14071158
+EV-849,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en18020421
+EV-850,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.1038/s41467-024-53644-0
+EV-851,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.jtrangeo.2024.103859
+EV-852,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1088/1742-6596/2601/1/012044
+EV-853,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/icirca65293.2025.11089579
+EV-854,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/itsc60802.2025.11423251
+EV-855,Include,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.scs.2023.104573
+EV-856,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/eem64765.2025.11050252
+EV-857,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2023.103943
+EV-859,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.trd.2024.104544
+EV-860,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/wevj15120575
+EV-862,Include,Other DOI,Model proposals only,Pending,,https://doi.org/10.1016/j.apenergy.2022.119638
+EV-863,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1016/j.egyr.2025.06.009
+EV-864,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1002/est2.70121
+EV-865,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/eem64765.2025.11050332
+EV-866,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.22758419
+EV-867,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/sefet55524.2022.9908886
+EV-868,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.30574/gjeta.2025.22.3.0066
+EV-869,Maybe,IEEE,Retrieval queue,Pending,,https://doi.org/10.1109/access.2025.3562531
+EV-870,Maybe,IEEE,Initial local,Include,Retain with limits,https://doi.org/10.1109/ias62731.2025.11061734
+EV-871,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.4271/2024-37-0003
+EV-872,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-024-79381-4
+EV-873,Maybe,IEEE,Initial local,Include,Retain,https://doi.org/10.1109/gridedge61154.2025.10887489
+EV-874,Maybe,Other DOI,First reconsideration,Include,Retain,https://doi.org/10.24840/2183-6493_009-005_001937
+EV-875,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.1038/s41598-025-31865-7
+EV-876,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2024.3750
+EV-877,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.34218/ijeet_17_04_002
+EV-878,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.5281/zenodo.18204243
+EV-879,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2022.0764
+EV-880,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.22541/authorea.15008703/v1
+EV-881,Maybe,IEEE,Initial local,Exclude,,https://doi.org/10.1109/isgteurope64741.2025.11305610
+EV-882,Maybe,Other DOI,Retrieval queue,Pending,,https://doi.org/10.1049/icp.2024.2110
+EV-883,Maybe,Other DOI,Model proposals only,Pending,,https://doi.org/10.3390/en15041389

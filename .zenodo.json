@@ -1,19 +1,20 @@
 {
-  "title": "Electric vehicle charging and the energy transition — interim systematic review replication package",
-  "description": "Reproducible checks for an interim review of renewable integration, grid flexibility and equitable access. Includes aggregate screening counts, a provisional map of 131 reports and within-study numerical comparisons. No pooled effect is estimated.",
+  "title": "Electric vehicle charging evidence: replication package",
+  "description": "Data and code for the numerical comparisons in a critical review of flexible electric vehicle charging. Includes the status of 747 referred reports, charging bills and emissions for six fleet scenarios, grid reinforcement savings, and bounds on charging feasibility. No pooled effect is estimated.",
   "creators": [
     {
-      "name": "Hamam, H.",
+      "name": "Hamam, Habib",
       "orcid": "0000-0002-5320-1012"
     }
   ],
   "license": "mit",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "keywords": [
     "electric vehicles",
-    "charging",
-    "systematic review",
-    "grid flexibility"
+    "smart charging",
+    "grid flexibility",
+    "operational emissions",
+    "critical review"
   ]
 }

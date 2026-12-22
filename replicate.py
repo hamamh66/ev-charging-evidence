@@ -1,65 +1,69 @@
-"""H. Hamam | EV charging review | MIT"""
-import csv, json
+"""Checks for the numerical comparisons in the EV charging review.
+H. Hamam, MIT licence. Python 3.9 or later, no external libraries."""
+import csv
+from collections import Counter
 from pathlib import Path
-base = Path(__file__).resolve().parent
-flow = json.loads((base/"flow.json").read_text())
+
+base = Path(__file__).resolve().parent if "__file__" in globals() else Path(".")
+
+
 def rows(name):
-    with (base/(name+".csv")).open(encoding="utf-8-sig", newline="") as f:
+    with (base / name).open(encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
 
-from collections import Counter
-if not __debug__:
-    raise RuntimeError("Run with assertions enabled")
-a,b = flow["paired"][0]
-c,d = flow["paired"][1]
-n = a+b+c+d
-availability = flow["availability"]
-assert sum(availability.values()) == flow["referred"] == 747
-assert n == availability["DOI matched"]+availability["Check version"] == 135
-assert sum(flow["decisions"].values()) == n
-print("Screened, referred, locally assessed",flow["screened"],flow["referred"],n)
-print("Local decisions",flow["decisions"])
-po = (a+d)/n
-pe = ((a+b)*(a+c)+(c+d)*(b+d))/n**2
-print(f"Observed agreement {po:.2%}, Cohen's kappa {(po-pe)/(1-pe):.5f}")
-m = rows("Evidence131")
-assert len(m) == len({r["Record"] for r in m}) == flow["decisions"]["Include"] == 131
-for key in ["File check","Topic","Evidence design","Use"]:
-    print(key,dict(Counter(r[key] for r in m)))
-assert sum(r["File check"]=="Check version" for r in m) == 13
-series=rows('EV009')
-assert len(series)==24
-for i in range(0,24,4):
- block=series[i:i+4]
- assert [x['Strategy'] for x in block]==list('1234')
- assert len({(x['Day'],x['Fleet']) for x in block})==1
- for field,pct,order in [('Cost_yuan','Cost_change_pct',[2,4,1,3]),('Emissions_kg','Emissions_change_pct',[3,4,1,2])]:
-  vals=[float(x[field]) for x in block]
-  assert sorted(range(1,5),key=lambda j:vals[j-1])==order
-  for x,v in zip(block,vals):assert abs(100*(v/vals[0]-1)-float(x[pct]))<0.00001
-assert Counter(x['Use'] for x in m)=={'Paired levels':11,'Reported magnitude':48,'Direction or profile':26,'Context or design':40,'Hold claim':6}
-assert Counter(x['Topic'] for x in m)=={'Network and scheduling':55,'Renewables and storage':34,'Emissions':25,'Access and service':17}
-assert Counter(x['Use'] for x in m if x['File check']=='DOI matched')=={'Paired levels':10,'Reported magnitude':44,'Direction or profile':24,'Context or design':36,'Hold claim':4}
-assert len(rows('Contrasts'))==29
-for x in rows('Contrasts'):
-    a0,a1=map(float,[x['Reference value'],x['Comparison value']])
-    assert abs(a1-a0-float(x['Difference']))<1e-5
-    if x['Unit']!='%':assert abs(100*(a1/a0-1)-float(x['Relative change (%)']))<1e-5
-mismatch=0
-for x in rows('Swap'):
-    g=100*(1-float(x['Strategy kg CO2e'])/float(x['Baseline kg CO2e']))
-    assert abs(g-float(x['From means (%)']))<1e-5
-    mismatch+=int(round(g,1)!=float(x['Reported saving (%)']))
-assert mismatch==8 and len(rows('Swap'))==12
-for x in rows('Grid'):
-    assert abs(float(x['Saving on total (%)'])-float(x['Saving on EV increment (%)'])*88.4/188.4)<.0001
-print('Validated all 131 reports, 29 contrasts, 12 swapping comparisons and 4 reinforcement scenarios')
 
-assert Counter(x['Evidence design'] for x in m)=={'System model or optimization':98,'Device or station model':13,'Inventory or profile':7,'Spatial or survey':6,'Trial or prototype':4,'Methods or demonstration':3}
-assert Counter(x['Use'] for x in m if x['File check']=='DOI matched')=={'Paired levels':10,'Reported magnitude':44,'Direction or profile':24,'Context or design':36,'Hold claim':4}
-assert len({x['Record'] for x in rows('Contrasts')})==13
-assert {x['Record'] for x in m if x['Use']=='Hold claim'}=={'EV-057','EV-169','EV-206','EV-614','EV-753','EV-854'}
+def close(a, b, tol):
+    if abs(a - b) > tol:
+        raise ValueError(f"{a} differs from {b}")
 
-print("EV-206 differences at one decimal", mismatch, "of 12")
-print("EV-031 final saving on total investment",rows("Grid")[-1]["Saving on total (%)"],"%")
-print("Claims on hold", [r["Record"] for r in m if r["Use"]=="Hold claim"])
+
+# 1. Report counts (Table 1 and Section 3)
+R = rows("Referrals.csv")
+status = Counter(r["Status"] for r in R)
+print("Reports by status:", dict(status), "total", len(R))
+print("Use of retained reports:", dict(Counter(r["Use"] for r in R if r["Use"])))
+ieee = [r for r in R if r["Source"] == "IEEE"]
+paired = {"Initial local", "First reconsideration", "Second reconsideration"}
+print("IEEE referrals:", len(ieee), "paired:", sum(r["Group"] in paired for r in ieee),
+      "share of retained: %.2f%%" % (100 * sum(r["Status"] == "Include" for r in ieee) / status["Include"]))
+
+# 2. Fleet schedules (Table 2, Tables S1 to S3). Strategy 1 uncontrolled, 2 price, 3 marginal emissions, 4 joint
+F = {}
+for r in rows("EV009.csv"):
+    F.setdefault((r["Day"], r["Fleet"]), {})[r["Strategy"]] = (float(r["Cost_yuan"]), float(r["Emissions_kg"]))
+lo, hi, bill, emis = [], [], [], []
+print("Day, fleet: extra bill, avoided kg, P to J, J to M, margin at 420")
+for (day, fleet), s in F.items():
+    U, P, M, J = s["1"], s["2"], s["3"], s["4"]
+    extra, avoided = J[0] - P[0], P[1] - J[1]
+    pj, jm = 1000 * extra / avoided, 1000 * (M[0] - J[0]) / (J[1] - M[1])
+    if not (P[0] < J[0] < M[0] and P[1] > J[1] > M[1] and pj < jm and J[0] < U[0] and J[1] < U[1]):
+        raise ValueError("Ordering of the schedules does not hold")
+    lo.append(pj); hi.append(jm)
+    bill.append(100 * (1 - J[0] / U[0])); emis.append(100 * (1 - J[1] / U[1]))
+    print(f"{day} {fleet}: {extra:.2f}, {avoided:.2f}, {pj:.1f}, {jm:.1f}, {0.42 * avoided - extra:.2f}")
+print(f"Thresholds {min(lo):.1f} to {max(lo):.1f}; common interval {max(lo):.0f} to {min(hi):.0f} yuan per tonne")
+print(f"Joint schedule saves {min(bill):.2f} to {max(bill):.2f}% of the bill and {min(emis):.2f} to {max(emis):.2f}% of emissions")
+
+# 3. Grid investment (Fig. 3)
+for inc in (58.3, 77.4, 78.8, 80.2):
+    print(f"{inc}% of the increment = {inc * 88.4 / 188.4:.1f}% of the total")
+
+# 4. Aggregation of savings (Section 5.4)
+S = rows("Swap.csv")
+diff = sum(round(100 * (1 - float(r["Strategy kg CO2e"]) / float(r["Baseline kg CO2e"])), 1)
+           != float(r["Reported saving (%)"]) for r in S)
+print("Battery swapping savings that differ at one decimal:", diff, "of", len(S))
+
+# 5. Other within-report calculations
+print(f"Peak: {100 * 609 / 4162:.2f}% and {100 * 532 / 4085:.2f}%")
+print(f"City-centre peak, two-way against one-way: {100 * (166.8 / 153.8 - 1):.2f}%")
+print(f"Taxi guidance, grid emissions: {100 * (1 - 1736.41 / 2161.96):.2f}%, cost: {100 * (1 - 5773.40 / 5843.32):.2f}%")
+print(f"Overload example: {300 * 1 / 2:.0f} kWh avoided, {675 / 2 - 150:.1f} kWh left")
+print(f"Pending positive screens: {100 * 34 / 194:.1f}% of 194")
+
+# 6. Bounds on joint feasibility (Table 3)
+for plan, m in {"A": (90, 80, 80), "B": (75, 90, 80), "C": (95, 95, 95)}.items():
+    print(f"Plan {plan}: product {m[0] * m[1] * m[2] / 1e4:.1f}, range {max(0, sum(m) - 200)} to {min(m)}")
+print(f"Plan A with access and time linked: {78 + 80 - 100} to {min(78, 80)}")
+print(f"Energy shortfall example: {100 * 40 / 85:.1f}%")
